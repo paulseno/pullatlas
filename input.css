@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body{
+    background-color: #141415;
+}
+.card-container{
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+.card-item{
+    width: 100%;
+    flex: 1 1 0;
+    min-height: 0;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.card-item img{
+    width: 80%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card-item p{
+    flex-shrink: 0;
+    font-size: 1.25rem;
+    color: rgb(151, 151, 151);
+}
+@theme {
+    --color-header-color: #1F1F24;
+    --color-dark-blue: #141415;
+    --color-accent-color: #3491E3;
+}
