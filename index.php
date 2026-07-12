@@ -4,27 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pull Atlas</title>
-    <link href="./output.css" rel="stylesheet">
+    <link href="./assets/css/output.css" rel="stylesheet">
 </head>
 <body class="flex h-dvh flex-col overflow-hidden">
-    <header class="shrink-0 w-full h-16 bg-header-color flex justify-center items-center border-b border-gray-600">
-        <div class="header-container w-full max-w-6xl h-full px-6 text-gray-400 flex justify-between items-center">
-            <div class="link-container flex justify-start items-center gap-20">
-                <img src="" alt="logo-image">
-                <a href="" class="games-link">Games</a>
-                <a href="" class="calculator-link">Calculator</a>
-                <a href="" class="about-link">About</a>
-            </div>
-            <div class="login-container">
-                <button class="login-link text-black bg-accent-color rounded-2xl px-6 py-2">Log in</button>
-            </div>
-        </div>
-    </header>   
+    <?php include 'includes/header.php'; ?>
 
     <!--browse section-->
     <main class="relative flex-1 min-h-0 flex justify-center items-center overflow-hidden">
         <div
-            class="absolute inset-0 bg-[url('/images/bg-1.jpg')] bg-cover bg-center">
+            class="absolute inset-0 bg-[url('../images/bg-1.jpg')] bg-cover bg-center">
         </div>
         <div
             class="absolute inset-0 bg-black/90">
@@ -37,7 +25,7 @@
                     <p class=" text-gray-400">Your all-in-one calculator to fuel your gambling addiction.</p>
                     <p class=" text-gray-400">Plan Ahead. Pull Smarter.</p>
                 </div>
-                <button class="login-link text-black bg-accent-color rounded-2xl px-10 py-2">Get Started</button>
+                <a href="login.php" class="login-link text-black bg-accent-color rounded-2xl px-10 py-2">Get Started</a>
             </div>
             <div class="carousel flex-1 h-full min-h-0 overflow-hidden flex flex-col">
                 <h1 class="shrink-0 text-4xl text-gray-300 flex flex-col items-center justify-center">Featured Games</h1>
@@ -45,15 +33,15 @@
                 <div class="card-container w-full flex flex-col gap-4 mt-3">
                     <div class="card-item">
                         <p>Genshin Impact</p>
-                        <img src="images/bg-1.jpg">
+                        <img src="assets/images/bg-1.jpg">
                     </div>
                     <div class="card-item">
                         <p>Wuthering Waves</p>
-                        <img src="images/bg-2.jpg">
+                        <img src="assets/images/bg-2.jpg">
                     </div>
                     <div class="card-item">
                         <p>Zenless Zone Zero</p>
-                        <img src="images/bg-3.jpg">
+                        <img src="assets/images/bg-3.jpg">
                     </div>
                 </div>
             </div>

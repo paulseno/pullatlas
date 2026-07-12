@@ -5,22 +5,24 @@
   :root, :host {
     --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-    --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-gray-600: oklch(44.6% 0.03 256.802);
     --color-gray-700: oklch(37.3% 0.034 259.733);
-    --color-gray-800: oklch(27.8% 0.033 256.848);
     --color-black: #000;
+    --color-white: #fff;
     --spacing: 0.25rem;
     --container-6xl: 72rem;
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
     --text-7xl: 4.5rem;
     --text-7xl--line-height: 1;
     --font-weight-bold: 700;
+    --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
@@ -189,6 +191,18 @@
   .z-10 {
     z-index: 10;
   }
+  .m-9 {
+    margin: calc(var(--spacing) * 9);
+  }
+  .mx-3 {
+    margin-inline: calc(var(--spacing) * 3);
+  }
+  .mx-6 {
+    margin-inline: calc(var(--spacing) * 6);
+  }
+  .mx-10 {
+    margin-inline: calc(var(--spacing) * 10);
+  }
   .mt-3 {
     margin-top: calc(var(--spacing) * 3);
   }
@@ -201,6 +215,9 @@
   .h-16 {
     height: calc(var(--spacing) * 16);
   }
+  .h-120 {
+    height: calc(var(--spacing) * 120);
+  }
   .h-dvh {
     height: 100dvh;
   }
@@ -209,6 +226,9 @@
   }
   .min-h-0 {
     min-height: 0;
+  }
+  .w-100 {
+    width: calc(var(--spacing) * 100);
   }
   .w-full {
     width: 100%;
@@ -267,21 +287,15 @@
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
   .border-b {
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 1px;
   }
-  .border-gray-400 {
-    border-color: var(--color-gray-400);
-  }
   .border-gray-600 {
     border-color: var(--color-gray-600);
-  }
-  .border-gray-700 {
-    border-color: var(--color-gray-700);
-  }
-  .border-gray-800 {
-    border-color: var(--color-gray-800);
   }
   .bg-accent-color {
     background-color: var(--color-accent-color);
@@ -295,8 +309,8 @@
   .bg-header-color {
     background-color: var(--color-header-color);
   }
-  .bg-\[url\(\'\/images\/bg-1\.jpg\'\)\] {
-    background-image: url('/images/bg-1.jpg');
+  .bg-\[url\(\'\.\.\/images\/bg-1\.jpg\'\)\] {
+    background-image: url('../images/bg-1.jpg');
   }
   .bg-cover {
     background-size: cover;
@@ -319,18 +333,13 @@
   .text-center {
     text-align: center;
   }
-  .font-mono {
-    font-family: var(--font-mono);
-  }
-  .font-sans {
-    font-family: var(--font-sans);
-  }
-  .font-serif {
-    font-family: var(--font-serif);
-  }
   .text-4xl {
     font-size: var(--text-4xl);
     line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-5xl {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
   }
   .text-7xl {
     font-size: var(--text-7xl);
@@ -351,6 +360,9 @@
   }
   .text-gray-700 {
     color: var(--color-gray-700);
+  }
+  .text-white {
+    color: var(--color-white);
   }
 }
 body {
@@ -383,6 +395,11 @@ body {
   flex-shrink: 0;
   font-size: 1.25rem;
   color: rgb(151, 151, 151);
+}
+.login-card input {
+  border: 1px solid white;
+  border-radius: 10rem;
+  padding: 10px;
 }
 @property --tw-border-style {
   syntax: "*";

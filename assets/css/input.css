@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@theme {
+    --color-header-color: #1F1F24;
+    --color-dark-blue: #141415;
+    --color-accent-color: #3491E3;
+}
+
 body{
     background-color: #141415;
 }
@@ -31,8 +37,11 @@ body{
     font-size: 1.25rem;
     color: rgb(151, 151, 151);
 }
-@theme {
-    --color-header-color: #1F1F24;
-    --color-dark-blue: #141415;
-    --color-accent-color: #3491E3;
+
+
+.login-card input{
+    border: 1px solid white;
+    border-radius: 10rem;
+    padding: 10px;
 }
+
